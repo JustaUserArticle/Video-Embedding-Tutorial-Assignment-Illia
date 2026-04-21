@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f4f9;
+}
+
+.step img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto 0;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #3498db;
+    margin-bottom: 30px;
+}
+
+.step {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.step img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border: 1px solid #ccc;
+}
+
+.example-video {
+    text-align: center;
+    padding: 20px;
+}
+
+.example-video iframe {
+    border: 5px solid #333;
+    border-radius: 10px;
+}
